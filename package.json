@@ -110,7 +110,7 @@
     "react-dom": "18.0.0",
     "tsup": "9.0.0",
     "typescript": "6.0.3",
-    "vite": "7.3.7",
+    "vite": "7.3.8",
     "vitest": "5.0.5"
   },
   "publishConfig": {
@@ -171,6 +171,9 @@
   },
   "overrides": {
     "esbuild": "0.28.2",
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "11.0.8"
+    },
     "@testing-library/react-hooks": {
       "react": "$react",
       "react-dom": "$react-dom",
