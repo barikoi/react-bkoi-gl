@@ -11,8 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bumped `vite` to `7.3.8` (`GHSA-p4f5-76q4-ffq7`).
 - Updated `cross-spawn` to `7.1.2` (`GHSA-w3gc-668g-rf8f`, `GHSA-m6qr-m48x-3xhh`).
 - Pinned `minimatch` to `11.0.8` for `@typescript-eslint/typescript-estree` via `overrides` (`GHSA-c859-jr93-m5j4`).
+- Raised the `minimatch` override to `11.0.22` (`GHSA-3924-r96c-gp9w`).
+- Updated transitive `es-toolkit` to `1.54.0` (`GHSA-mc5p-3gj7-h877`).
 
 ### Changed
+- Bumped the bundled engine `maplibre-gl` 6.9.1 → 6.15.0 and refreshed dev dependencies (`playwright` 1.64.1, TypeScript-ESLint 8.72.0, Prettier 3.9.10, Publint 0.3.25).
 - Updated dev/build toolchain (`tsup` 9.0.0, `vitest` 5.0.5, `jsdom` 30.1.3) and regenerated worker bundle and badges.
 - Updated CI workflow actions, Dependabot `exclude-paths` glob for `tests/framework`, and `check:readme` `tsc` resolution.
 

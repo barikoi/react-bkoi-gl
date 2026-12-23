@@ -75,9 +75,9 @@ setWorkerUrl('/maplibre/maplibre-gl-worker.mjs');
 
 **CDN / no bundler**
 ```html
-<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@^6.6.0/dist/maplibre-gl.css" />
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@^6.15.0/dist/maplibre-gl.css" />
 <script type="module">
-  import * as maplibregl from 'https://unpkg.com/maplibre-gl@^6.6.0/dist/maplibre-gl.mjs';
+  import * as maplibregl from 'https://unpkg.com/maplibre-gl@^6.15.0/dist/maplibre-gl.mjs';
 </script>
 ```
 (Always pin a version; `@latest` can break on major releases.)
@@ -93,7 +93,7 @@ setWorkerUrl('/maplibre/maplibre-gl-worker.mjs');
 | MapLibre organization | https://github.com/maplibre |
 | News / newsletters | https://maplibre.org/news/ |
 
-Current latest (as of verification): **6.6.0** (npm).
+Current latest (as of writing): **6.15.0** (npm).
 
 ---
 

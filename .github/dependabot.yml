@@ -5,7 +5,7 @@
 # - PRs target the "deps" branch, never master directly; review warnings
 #   manually and merge to master only when you choose.
 # - tests/framework/ is excluded: consumer repro apps intentionally pin old
-#   framework versions (react-scripts 5, Next 13/14, Vite 5/6) for
+#   framework versions (react-scripts 5, Next 13–16, Vite 5–7) for
 #   compatibility testing of the built library.
 version: 2
 updates:
